@@ -40,7 +40,7 @@ Notes: "The tanker trailers that transported the premix were also used to carry 
 "  
 Backhauling can infect trucks.  
 
-9. Recent network evolution increases the potential for large epidemics in the British cattle population
+9. Recent network evolution increases the potential for large epidemics in the British cattle population  
 S.E Robinson, M.G Everett, R.M Christley  
 http://rsif.royalsocietypublishing.org/content/4/15/669.abstract?ijkey=db3f3cdb3d7e290e28d9fd243f0e4c5cb04c0194&keytype2=tf_ipsecsha
 
