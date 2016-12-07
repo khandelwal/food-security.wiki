@@ -22,7 +22,7 @@ Also, not an academic paper.
 
 4. Individual identity and movement networks for disease metapopulations
 Matt J. Keeling, Leon Danona, Matthew C. Vernon, and Thomas A. House
-http://www.pnas.org/content/107/19/8866.full 
+http://www.pnas.org/content/107/19/8866.full  
 Notes: Talks about cattle movement in the UK
 
 
