@@ -1,0 +1,15 @@
+
+
+
+Links from Google Scholar: 
+
+1. The Globalization of Organic Agro-Food Networks
+http://www.sciencedirect.com/science/article/pii/S0305750X04000270
+
+Abstract
+This article analyzes the booming world trade in organic agro-foods such as tropical products, counterseasonal fresh produce, and processed foods. Research focuses on expanding South–North networks linking major US and European markets with major production regions, particularly in Latin America. Employing a commodity network approach, I analyze organic production, distribution, and consumption patterns and the roles of social, political, and economic actors in consolidating international trade. Organic certification proves central to network governance, shaping product specifications, production parameters, and enterprise participation. My analysis identifies key contradictions between mainstream agro-industrial and alternative movement conventions in global organic networks.
+
+Keywords
+organic; globalization; trade; commodity chains; certification; regulation
+
+
