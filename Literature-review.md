@@ -26,6 +26,13 @@ Notes: Talks about cattle movement in the UK
 R. R. Kao, L. Danon ,D. M. Green and I. Z. Kiss
 http://rspb.royalsocietypublishing.org/content/royprsb/273/1597/1999.full.pdf
 
+6. THE ROLE OF TRUCK WASH PRACTICES IN DISSEMINATION OF SALMONELLA AND CAMPYLOBACTER IN COMMERCIAL SWINE PRODUCTION.  
+Paul M. Dorr*, Heather Lowman, Wondwossen Gebreyes  
+http://lib.dr.iastate.edu/cgi/viewcontent.cgi?article=1559&context=safepork
+
+7. Delivering Food Safety, Food Quality, and Sustainable Production Practices: The Label Rouge Poultry System in France
+Randall E. Westgren
+(paywall)
 
 
 
