@@ -14,7 +14,10 @@ organic; globalization; trade; commodity chains; certification; regulation
 
 2. Food That Travels Well - By JAMES E. McWILLIAMS
 http://staff.washington.edu/jhannah/geog270aut07/readings/ClimateChange/McWilliams%20-%20Food%20Miles.pdf
-
 Not an academic paper, but talks about food miles and carbon emissions.
+
+3. Transportation: The Squeaky Wheel of the Food Safety System 
+http://www.zipcon.net/~foodsafe/www.foodsafetyprofessionals.com/www.foodsafetyprofessionals.com/keenertrans.pdf
+Also, not an academic paper. 
 
 
