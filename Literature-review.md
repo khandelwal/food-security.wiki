@@ -22,6 +22,10 @@ Matt J. Keeling, Leon Danona, Matthew C. Vernon, and Thomas A. House
 http://www.pnas.org/content/107/19/8866.full  
 Notes: Talks about cattle movement in the UK
 
+5. Demographic structure and pathogen dynamics on the network of livestock movements in Great Britain
+R. R. Kao, L. Danon ,D. M. Green and I. Z. Kiss
+http://rspb.royalsocietypublishing.org/content/royprsb/273/1597/1999.full.pdf
+
 
 
 
