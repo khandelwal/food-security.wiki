@@ -34,6 +34,7 @@ Randall E. Westgren
 (paywall)
 
 8. A National Outbreak of Salmonella enteritidis Infections from Ice Cream  
+Thomas W. Hennessy et. al.  
 Notes: "The tanker trailers that transported the premix were also used to carry nonpasteurized liquid eggs, oils, molasses, corn syrup, and pasteurized dairy products. The trucking company reported undertaking a new contract beginning around July 1, 1994, that greatly increased the amount of nonpasteurized eggs they were transporting from egg-breaking plants in Nebraska and Iowa to processing facilities in Minnesota. After July 1, backhauling a load of nonpasteurized eggs after transporting a load of ice cream premix became a common practice.
 "  
 Backhauling can infect trucks.  
